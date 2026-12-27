@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bravo1-v4';
+const CACHE_NAME = 'bravo1-v5';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
